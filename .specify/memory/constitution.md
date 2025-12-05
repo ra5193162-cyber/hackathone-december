@@ -1,55 +1,60 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: N/A --> 0.1.0
+Modified principles:
+- [PRINCIPLE_1_NAME] -> I. Spec-Driven Development (SDD)
+- [PRINCIPLE_2_NAME] -> II. Content as Code
+- [PRINCIPLE_3_NAME] -> III. Automated Publishing
+- [PRINCIPLE_4_NAME] -> IV. AI Collaboration
+- [PRINCIPLE_5_NAME] -> V. Modularity and Reusability
+Added sections:
+- Technology Stack
+- Development Workflow
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ⚠ pending
+- .specify/templates/spec-template.md: ⚠ pending
+- .specify/templates/tasks-template.md: ⚠ pending
+- .specify/templates/commands/*.md: ⚠ pending
+Follow-up TODOs: None
+-->
+# AI Spec-Driven Book Creation Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development (SDD)
+All book content creation and related technical development MUST follow a spec-driven approach using SpecKit Plus. Specifications will define content structure, technical requirements, and acceptance criteria.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Content as Code
+Book content MUST be treated as code, managed within a Git-based version control system (GitHub). Content MUST be written in Markdown and adhere to defined formatting and styling guidelines. All changes MUST be tracked via commits and pull requests.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Automated Publishing
+The Docusaurus book site MUST be automatically built and deployed to GitHub Pages upon approved content changes in the main branch. The CI/CD pipeline MUST ensure content integrity and site functionality before deployment.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. AI Collaboration
+Claude Code MUST be utilized as an AI assistant throughout the book creation process. This includes assistance with content generation, editing, technical task execution, and adherence to project specifications.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Modularity and Reusability
+Book content and Docusaurus components SHOULD be designed for modularity and reusability. Common sections, code examples, and UI elements SHOULD be structured to minimize duplication and promote consistency.
 
-### [PRINCIPLE_6_NAME]
+### VI. Versioning
+Book content and the Docusaurus site will follow semantic versioning. Major versions indicate significant structural or content changes, minor versions for new features or substantial content additions, and patch versions for bug fixes or minor content updates.
 
+## Technology Stack
 
-[PRINCIPLE__DESCRIPTION]
+This project will utilize Docusaurus for static site generation, GitHub Pages for hosting, SpecKit Plus for specification management, and Claude Code as the primary AI development assistant.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Content creation and development will follow a structured workflow:
+1.  **Specification**: Define content and feature requirements using SpecKit Plus.
+2.  **Content Creation/Development**: Draft content or implement features.
+3.  **Review**: Peer review and AI review (via Claude Code) of content and code.
+4.  **Build**: Automated Docusaurus site build and preview generation.
+5.  **Deployment**: Automated deployment to GitHub Pages upon successful review and build.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution supersedes all other project practices and documentation. Amendments to this Constitution require a formal proposal, team consensus, and documentation of the changes. All development and content contributions MUST comply with these principles.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 0.1.0 | **Ratified**: 2025-12-05 | **Last Amended**: 2025-12-05
